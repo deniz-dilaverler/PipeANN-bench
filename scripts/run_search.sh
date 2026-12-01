@@ -4,9 +4,9 @@ set -euo pipefail
 # SIFT100M PipeANN throughput configuration from tests-pipeann/fig12.sh and eval_f.sh.
 search_binary=build/tests/search_disk_index
 data_type=uint8
-index_prefix=/mnt/nvme2/indices/bigann/100m
-query=/mnt/nvme/data/bigann/bigann_query.bbin
-ground_truth=/mnt/nvme/data/bigann/100M_gt.bin
+index_prefix=/mnt/pipeann/sift/100M/R96/index_
+query=/sift/bigann_query.in
+ground_truth=/sift/bigann_gt_100M.ibin
 thread_values=(1 4 8 16 32 52)
 beam_width=32
 top_k=10
